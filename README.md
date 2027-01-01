@@ -4,13 +4,6 @@ A web-based application built using **Python, Streamlit, SQLite, and Folium** th
 
 ---
 
-## 👥 Team Details — Eco Innovators (3rd Sem, Data Science)
-* **Deepika G** — `1HM25DS007`
-* **Kirana Oursang** — `1HM25DS008`
-* **Prarthana M** — `1HM25DS012`
-* **Thanushree** — `1HM25DS021`
-
----
 
 ## ✨ Key Features
 ### 1. Citizen Portal
